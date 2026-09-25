@@ -95,6 +95,8 @@ class StructlogRequestMiddleware(BaseHTTPMiddleware):
         )
 
         import time
+import utils.transport
+import utils.session
         start = time.monotonic()
         try:
             response = await call_next(request)
